@@ -1,8 +1,24 @@
-## Definición de Terminado (ATDD / DDD)
+## PBI o Issue relacionado
 
-- [ ] El Issue describe los criterios de aceptación en Gherkin (Given/When/Then) y marca con ★ el flujo crítico.
-- [ ] Los escenarios ATDD `.feature` automatizados están en verde (sin `@skip` ni `xfail`), incluidos los de flujo crítico ★.
-- [ ] Los commits siguen la secuencia RED -> GREEN -> REFACTOR (una fase por commit).
-- [ ] `ruff check .` sin errores y `ruff format --check .` limpio.
-- [ ] Cobertura >= 70% en `src/dominio` y `src/infraestructura` (sin `src/presentacion`).
-- [ ] Wireframe (`docs/wireframes/README.md`) y documentación (`docs/`) actualizados.
+Closes #
+
+## Descripción del cambio
+
+## Evidencia de pruebas
+
+## Definition of Done
+
+- [ ] Historia de usuario documentada.
+- [ ] Criterios de aceptación escritos en Gherkin.
+- [ ] Issue y PBI vinculados.
+- [ ] Wireframe revisado cuando corresponda.
+- [ ] TDD y sus resultados registrados cuando corresponda.
+- [ ] ATDD aprobado para los flujos críticos.
+- [ ] Ruff check aprobado.
+- [ ] Ruff format aprobado.
+- [ ] Pytest aprobado.
+- [ ] Cobertura de dominio e infraestructura igual o superior al 70 %.
+- [ ] Documentación actualizada.
+- [ ] CI de GitHub Actions en verde.
+- [ ] Revisión aprobada por otro integrante.
+- [ ] Validación del Product Owner.
