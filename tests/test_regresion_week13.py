@@ -202,9 +202,7 @@ def test_producto_con_valor_no_numerico_no_se_guarda(db_session, datos_regresion
     modal._guardar()
 
     assert db_session.scalar(select(func.count(ProductoModel.id))) == 2
-    modal.mostrar_error.assert_called_once_with(
-        "El precio y el stock deben ser numeros validos."
-    )
+    modal.mostrar_error.assert_called_once_with("El precio y el stock deben ser numeros validos.")
     modal.cerrar.assert_not_called()
 
 
