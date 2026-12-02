@@ -53,6 +53,7 @@ jobs:
           finally:
               engine.dispose()
           PY
+      - name: Mostrar registros
         if: failure()
         run: docker compose logs
       - name: Detener los contenedores del CI
