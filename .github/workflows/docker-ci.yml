@@ -55,7 +55,15 @@ jobs:
           PY
       - name: Mostrar registros
         if: failure()
-        run: docker compose logs
+        run: |
+          docker compose ps -a
+          docker compose logs --no-color aplicacion
+          ID=$(docker compose ps -aq aplicacion)
+          if [ -n "$ID" ]; then
+            docker inspect --format '{{json .State.Health}}' "$ID"
+            docker exec "$ID" ls -la /app/data /usr/share/novnc || true
+            docker exec "$ID" python -c "import urllib.request; print(urllib.request.urlopen('http://127.0.0.1:6080/vnc.html', timeout=5).status)" || true
+          fi
       - name: Detener los contenedores del CI
         if: always()
         run: docker compose down
