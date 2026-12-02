@@ -39,3 +39,8 @@ La rama `feature/cuentas-historial-constancia` requiere revisión y PR antes de 
 ## Gestión
 
 PBI-01 corresponde al Issue #1 (título previo PBI-02, cambiar solo tras revisión); PBI-09 corresponde al Issue #9. Issues #2 y #3 están cerrados y sirven de evidencia de interfaz. No duplicar esos registros ni cerrar automáticamente los nuevos.
+
+Los Issues #22–#29 corresponden, en orden, a PBI-02–PBI-08 y PBI-10; los
+Issues #30–#32 corresponden a PBI-11–PBI-13. Al 2 de diciembre de 2026
+estos Issues siguen abiertos. Los criterios técnicos deben contrastarse con
+evidencia de operación real antes de solicitar el cierre al Product Owner.

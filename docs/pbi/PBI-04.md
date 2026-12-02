@@ -4,7 +4,7 @@
 - Prioridad: Alta
 - Estimación propuesta: 5 puntos
 - Estado técnico: Implementado; verificar visualmente
-- Issue existente: Por registrar
+- Issue existente: [#25](https://github.com/Oma238/optifiber-ftth-final/issues/25) (abierto)
 
 ## Historia de usuario
 
