@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="/static/tienda.css">
 </head>
 <body>
-<header><strong>OPTIFIBER <em>/ SHOP</em></strong><span class="top-note">Especialistas en conectividad · Demo local</span><a href="#carrito-panel" class="cart-link">Mi carrito <span id="cantidad">0</span></a></header>
+<header><strong>OPTIFIBER <em>/ SHOP</em></strong><span class="top-note">Especialistas en conectividad · Demo local</span><button id="cuenta-btn" class="secundario" type="button">Mi cuenta</button><a href="#carrito-panel" class="cart-link">Mi carrito <span id="cantidad">0</span></a></header>
 <main>
 <section class="hero"><div><small>TECNOLOGÍA PARA TU HOGAR</small><h1>Conecta tu mundo.</h1><p>Encuentra equipos de red, fibra óptica y accesorios para llevar tu conexión al siguiente nivel.</p><a href="#catalogo" class="hero-link">Explorar productos →</a></div><img src="/static/productos/hero.png" alt="Hogar conectado mediante fibra óptica"></section>
 <div class="perks"><span>✓ Inventario actualizado</span><span>✓ Precios en soles</span><span>✓ Compra de demostración</span></div>
@@ -14,6 +14,10 @@
 <aside id="carrito-panel"><h2>Mi carrito</h2><div id="carrito"></div><div class="resumen"><p>Subtotal <b id="subtotal">S/ 0.00</b></p><p>Descuento <b id="descuento">S/ 0.00</b></p><p class="total">TOTAL <b id="total">S/ 0.00</b></p></div><button id="confirmar" disabled>Continuar compra →</button><small>Compra local · Sin cobros reales.</small><p role="status" id="mensaje"></p></aside></div>
 </main>
 <dialog id="detalle"><h2 id="detalle-titulo"></h2><p id="detalle-texto"></p><button id="cerrar">Cerrar</button></dialog>
+<dialog id="cuenta-modal" class="cuenta-modal"><button id="cerrar-cuenta" class="secundario" type="button" aria-label="Cerrar">×</button><h2>Mi cuenta</h2>
+<div id="formularios-cuenta"><form id="ingreso-form"><h3>Ingresar</h3><label>Correo<input name="email" type="email" required autocomplete="username"></label><label>Clave<input name="password" type="password" required autocomplete="current-password"></label><button type="submit">Ingresar</button></form>
+<form id="registro-form"><h3>Crear cuenta nueva</h3><p>Si ya compraste como invitado, consulta al negocio para asociar tus pedidos anteriores.</p><label>Nombre<input name="nombre" required maxlength="120"></label><label>DNI / RUC<input name="documento" required pattern="[0-9]{8}|[0-9]{11}" inputmode="numeric"></label><label>Teléfono<input name="telefono" required maxlength="20"></label><label>Dirección<input name="direccion" required maxlength="200"></label><label>Correo<input name="email" type="email" required maxlength="120" autocomplete="username"></label><label>Clave (12 a 128 caracteres)<input name="password" type="password" required minlength="12" maxlength="128" autocomplete="new-password"></label><button type="submit">Registrarme</button></form></div>
+<div id="cuenta-privada" hidden><p id="saludo-cuenta"></p><button id="salir-cuenta" type="button" class="secundario">Cerrar sesión</button><h3>Mis pedidos</h3><div id="historial" aria-live="polite"></div></div><p id="error-cuenta" role="status"></p></dialog>
 <dialog id="checkout-modal"><div class="checkout-head"><div><small>FINALIZA TU COMPRA</small><h2 id="paso-titulo">Datos del comprador</h2></div><button id="cerrar-checkout" class="secundario" aria-label="Cerrar">×</button></div>
 <div class="pasos"><span id="p1" class="activo">1 · Datos</span><span id="p2">2 · Pago</span><span id="p3">3 · Pedido</span></div>
 <form id="checkout">

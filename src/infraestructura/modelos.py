@@ -72,9 +72,28 @@ class ClienteModel(Base):
         cascade="all, delete-orphan",
         order_by="PedidoModel.id",
     )
+    cuenta: Mapped[CuentaModel | None] = relationship(
+        back_populates="cliente", uselist=False, cascade="all, delete-orphan"
+    )
 
     def __repr__(self) -> str:
         return f"ClienteModel(id={self.id!r}, documento={self.documento!r}, nombre={self.nombre!r})"
+
+
+class CuentaModel(Base):
+    """Credenciales separadas de los clientes e invitaciones anteriores."""
+
+    __tablename__ = "cuentas"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    cliente_id: Mapped[int] = mapped_column(
+        ForeignKey("clientes.id", ondelete="CASCADE"), unique=True, nullable=False
+    )
+    email: Mapped[str] = mapped_column(String(120), unique=True, nullable=False, index=True)
+    password_hash: Mapped[str] = mapped_column(String(255), nullable=False)
+    creado_en: Mapped[datetime] = mapped_column(DateTime, default=datetime.now, nullable=False)
+
+    cliente: Mapped[ClienteModel] = relationship(back_populates="cuenta")
 
 
 class CategoriaModel(Base):
