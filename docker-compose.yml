@@ -1,7 +1,30 @@
 services:
+  aplicacion:
+    build: .
+    environment:
+      RUTA_DB: /app/data/optifiber.db
+    command: ["sh", "/app/scripts/iniciar_gui.sh"]
+    ports:
+      - "127.0.0.1:6080:6080"
+    volumes:
+      - optifiber_data:/app/data
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import pathlib, urllib.request; assert pathlib.Path('/app/data/optifiber.db').is_file(); urllib.request.urlopen('http://127.0.0.1:6080/vnc.html', timeout=3).close()"
+      interval: 5s
+      timeout: 4s
+      retries: 12
+      start_period: 15s
+
   pruebas:
     build: .
     environment:
       RUTA_DB: ":memory:"
-    command: pytest
+    command: ["pytest", "--cov=src/dominio", "--cov=src/infraestructura", "--cov-fail-under=70"]
     profiles: ["pruebas"]
+
+volumes:
+  optifiber_data:

@@ -1,6 +1,7 @@
 FROM python:3.12-slim
 
-RUN apt-get update && apt-get install -y --no-install-recommends python3-tk \
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3-tk xvfb xauth x11-utils x11vnc novnc websockify openbox fonts-dejavu-core \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app

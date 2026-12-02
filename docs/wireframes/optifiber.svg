@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1290" width="1400" height="1290">
+<rect width="1400" height="1290" fill="#eef1f4"/>
+<text x="35" y="47" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#263443">OptiFiber FTTH · Wireframes de escritorio</text>
+<text x="35" y="72" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#263443">Esquemas del diseño implementado · PBI-01, PBI-02 y PBI-03</text>
+<text x="35" y="117" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#263443">Dashboard</text>
+<text x="495" y="117" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">PBI-03</text>
+<rect x="35" y="130" width="650" height="342" rx="9" fill="#fff" stroke="#526474"/>
+<rect x="35" y="130" width="133" height="342" rx="9" fill="#dfe5eb" stroke="#a5b0ba"/>
+<text x="50" y="160" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#263443">OptiFiber</text>
+<rect x="44" y="179" width="115" height="29" rx="6" fill="#c4d0db" stroke="#9ba9b4"/>
+<text x="53" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Dashboard</text>
+<text x="53" y="234" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Catálogo</text>
+<text x="53" y="269" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Clientes</text>
+<text x="53" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Pedidos</text>
+<text x="53" y="339" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Reportes</text>
+<text x="185" y="162" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#263443">Dashboard</text>
+<path d="M175 177H673V177" stroke="#bac3cc" fill="none"/>
+<rect x="185" y="192" width="113" height="52" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="196" y="214" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Clientes</text>
+<rect x="305" y="192" width="113" height="52" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="316" y="214" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Pedidos</text>
+<rect x="425" y="192" width="113" height="52" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="436" y="214" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Ingresos</text>
+<rect x="545" y="192" width="113" height="52" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="556" y="214" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Stock bajo</text>
+<rect x="185" y="256" width="238" height="210" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="196" y="278" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Pedidos recientes</text>
+<rect x="433" y="256" width="238" height="210" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="444" y="278" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Productos con stock bajo</text>
+<path d="M197 292H406V292" stroke="#bac3cc" fill="none"/>
+<path d="M445 292H656V292" stroke="#bac3cc" fill="none"/>
+<path d="M197 331H406V331" stroke="#bac3cc" fill="none"/>
+<path d="M445 331H656V331" stroke="#bac3cc" fill="none"/>
+<path d="M197 370H406V370" stroke="#bac3cc" fill="none"/>
+<path d="M445 370H656V370" stroke="#bac3cc" fill="none"/>
+<path d="M197 409H406V409" stroke="#bac3cc" fill="none"/>
+<path d="M445 409H656V409" stroke="#bac3cc" fill="none"/>
+<text x="715" y="117" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#263443">Catálogo</text>
+<text x="1175" y="117" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">PBI-01 / 02</text>
+<rect x="715" y="130" width="650" height="342" rx="9" fill="#fff" stroke="#526474"/>
+<rect x="715" y="130" width="133" height="342" rx="9" fill="#dfe5eb" stroke="#a5b0ba"/>
+<text x="730" y="160" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#263443">OptiFiber</text>
+<text x="733" y="199" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Dashboard</text>
+<rect x="724" y="214" width="115" height="29" rx="6" fill="#c4d0db" stroke="#9ba9b4"/>
+<text x="733" y="234" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Catálogo</text>
+<text x="733" y="269" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Clientes</text>
+<text x="733" y="304" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Pedidos</text>
+<text x="733" y="339" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Reportes</text>
+<text x="865" y="162" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#263443">Catálogo</text>
+<path d="M855 177H1353V177" stroke="#bac3cc" fill="none"/>
+<rect x="865" y="192" width="246" height="39" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="876" y="214" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Buscar por SKU o nombre</text>
+<rect x="1120" y="192" width="105" height="39" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="1131" y="214" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Categoría</text>
+<rect x="1235" y="192" width="116" height="39" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="1246" y="214" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Nuevo producto</text>
+<rect x="865" y="247" width="486" height="183" rx="6" fill="#fff" stroke="#8796a3"/>
+<rect x="865" y="247" width="486" height="33" rx="6" fill="#e4e9ed" stroke="#8796a3"/>
+<text x="873" y="267" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">SKU</text>
+<text x="954" y="267" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Producto</text>
+<text x="1035" y="267" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Categoría</text>
+<text x="1116" y="267" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Precio</text>
+<text x="1197" y="267" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Stock</text>
+<text x="1278" y="267" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Estado</text>
+<path d="M865 280H1351V280" stroke="#bac3cc" fill="none"/>
+<rect x="873" y="290" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="954" y="290" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1035" y="290" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1116" y="290" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1197" y="290" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1278" y="290" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M865 310H1351V310" stroke="#bac3cc" fill="none"/>
+<rect x="873" y="320" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="954" y="320" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1035" y="320" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1116" y="320" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1197" y="320" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1278" y="320" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M865 340H1351V340" stroke="#bac3cc" fill="none"/>
+<rect x="873" y="350" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="954" y="350" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1035" y="350" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1116" y="350" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1197" y="350" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1278" y="350" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M865 370H1351V370" stroke="#bac3cc" fill="none"/>
+<rect x="873" y="380" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="954" y="380" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1035" y="380" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1116" y="380" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1197" y="380" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1278" y="380" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M865 400H1351V400" stroke="#bac3cc" fill="none"/>
+<rect x="873" y="410" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="954" y="410" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1035" y="410" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1116" y="410" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1197" y="410" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="1278" y="410" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<text x="35" y="512" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#263443">Clientes</text>
+<text x="495" y="512" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">PBI-02 / 03</text>
+<rect x="35" y="525" width="650" height="342" rx="9" fill="#fff" stroke="#526474"/>
+<rect x="35" y="525" width="133" height="342" rx="9" fill="#dfe5eb" stroke="#a5b0ba"/>
+<text x="50" y="555" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#263443">OptiFiber</text>
+<text x="53" y="594" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Dashboard</text>
+<text x="53" y="629" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Catálogo</text>
+<rect x="44" y="644" width="115" height="29" rx="6" fill="#c4d0db" stroke="#9ba9b4"/>
+<text x="53" y="664" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Clientes</text>
+<text x="53" y="699" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Pedidos</text>
+<text x="53" y="734" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Reportes</text>
+<text x="185" y="557" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#263443">Clientes</text>
+<path d="M175 572H673V572" stroke="#bac3cc" fill="none"/>
+<rect x="185" y="587" width="345" height="39" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="196" y="609" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Buscar nombre, documento o correo</text>
+<rect x="540" y="587" width="130" height="39" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="551" y="609" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Nuevo cliente</text>
+<rect x="185" y="642" width="486" height="183" rx="6" fill="#fff" stroke="#8796a3"/>
+<rect x="185" y="642" width="486" height="33" rx="6" fill="#e4e9ed" stroke="#8796a3"/>
+<text x="193" y="662" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Documento</text>
+<text x="290" y="662" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Cliente</text>
+<text x="387" y="662" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Teléfono</text>
+<text x="484" y="662" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Correo</text>
+<text x="581" y="662" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Pedidos</text>
+<path d="M185 675H671V675" stroke="#bac3cc" fill="none"/>
+<rect x="193" y="685" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="290" y="685" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="387" y="685" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="484" y="685" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="581" y="685" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M185 705H671V705" stroke="#bac3cc" fill="none"/>
+<rect x="193" y="715" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="290" y="715" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="387" y="715" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="484" y="715" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="581" y="715" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M185 735H671V735" stroke="#bac3cc" fill="none"/>
+<rect x="193" y="745" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="290" y="745" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="387" y="745" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="484" y="745" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="581" y="745" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M185 765H671V765" stroke="#bac3cc" fill="none"/>
+<rect x="193" y="775" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="290" y="775" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="387" y="775" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="484" y="775" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="581" y="775" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M185 795H671V795" stroke="#bac3cc" fill="none"/>
+<rect x="193" y="805" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="290" y="805" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="387" y="805" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="484" y="805" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="581" y="805" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<text x="715" y="512" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#263443">Pedidos</text>
+<text x="1175" y="512" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">PBI-01</text>
+<rect x="715" y="525" width="650" height="342" rx="9" fill="#fff" stroke="#526474"/>
+<rect x="715" y="525" width="133" height="342" rx="9" fill="#dfe5eb" stroke="#a5b0ba"/>
+<text x="730" y="555" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#263443">OptiFiber</text>
+<text x="733" y="594" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Dashboard</text>
+<text x="733" y="629" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Catálogo</text>
+<text x="733" y="664" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Clientes</text>
+<rect x="724" y="679" width="115" height="29" rx="6" fill="#c4d0db" stroke="#9ba9b4"/>
+<text x="733" y="699" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Pedidos</text>
+<text x="733" y="734" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Reportes</text>
+<text x="865" y="557" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#263443">Pedidos</text>
+<path d="M855 572H1353V572" stroke="#bac3cc" fill="none"/>
+<rect x="865" y="587" width="237" height="32" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="876" y="609" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Nuevo pedido</text>
+<rect x="1112" y="587" width="239" height="32" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="1123" y="609" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Historial</text>
+<rect x="865" y="628" width="150" height="170" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="876" y="650" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Seleccionar cliente</text>
+<rect x="1022" y="628" width="151" height="170" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="1033" y="650" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Agregar productos</text>
+<rect x="1180" y="628" width="171" height="170" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="1191" y="650" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Carrito</text>
+<path d="M873 683H1004V683" stroke="#bac3cc" fill="none"/>
+<path d="M1030 683H1161V683" stroke="#bac3cc" fill="none"/>
+<path d="M1188 683H1319V683" stroke="#bac3cc" fill="none"/>
+<path d="M873 716H1004V716" stroke="#bac3cc" fill="none"/>
+<path d="M1030 716H1161V716" stroke="#bac3cc" fill="none"/>
+<path d="M1188 716H1319V716" stroke="#bac3cc" fill="none"/>
+<path d="M873 749H1004V749" stroke="#bac3cc" fill="none"/>
+<path d="M1030 749H1161V749" stroke="#bac3cc" fill="none"/>
+<path d="M1188 749H1319V749" stroke="#bac3cc" fill="none"/>
+<text x="873" y="822" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Subtotal · Descuento 5 % · Total</text>
+<rect x="1180" y="807" width="171" height="39" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="1191" y="829" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Confirmar pedido</text>
+<text x="35" y="907" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#263443">Reportes</text>
+<text x="495" y="907" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">PBI-03</text>
+<rect x="35" y="920" width="650" height="342" rx="9" fill="#fff" stroke="#526474"/>
+<rect x="35" y="920" width="133" height="342" rx="9" fill="#dfe5eb" stroke="#a5b0ba"/>
+<text x="50" y="950" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#263443">OptiFiber</text>
+<text x="53" y="989" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Dashboard</text>
+<text x="53" y="1024" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Catálogo</text>
+<text x="53" y="1059" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Clientes</text>
+<text x="53" y="1094" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#263443">Pedidos</text>
+<rect x="44" y="1109" width="115" height="29" rx="6" fill="#c4d0db" stroke="#9ba9b4"/>
+<text x="53" y="1129" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Reportes</text>
+<text x="185" y="952" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#263443">Reportes</text>
+<path d="M175 967H673V967" stroke="#bac3cc" fill="none"/>
+<rect x="185" y="982" width="155" height="50" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="196" y="1004" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Ingresos</text>
+<rect x="348" y="982" width="155" height="50" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="359" y="1004" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Pedidos</text>
+<rect x="511" y="982" width="155" height="50" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="522" y="1004" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Unidades</text>
+<rect x="185" y="1042" width="234" height="100" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="196" y="1064" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Pedidos por estado</text>
+<rect x="429" y="1042" width="242" height="100" rx="6" fill="#f8fafb" stroke="#8796a3"/>
+<text x="440" y="1064" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="#263443">Stock bajo</text>
+<rect x="185" y="1154" width="486" height="93" rx="6" fill="#fff" stroke="#8796a3"/>
+<rect x="185" y="1154" width="486" height="33" rx="6" fill="#e4e9ed" stroke="#8796a3"/>
+<text x="193" y="1174" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">SKU</text>
+<text x="314" y="1174" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Producto</text>
+<text x="436" y="1174" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Unidades</text>
+<text x="557" y="1174" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#263443">Ingresos</text>
+<path d="M185 1187H671V1187" stroke="#bac3cc" fill="none"/>
+<rect x="193" y="1197" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="314" y="1197" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="436" y="1197" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="557" y="1197" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<path d="M185 1217H671V1217" stroke="#bac3cc" fill="none"/>
+<rect x="193" y="1227" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="314" y="1227" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="436" y="1227" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<rect x="557" y="1227" width="55" height="7" rx="2" fill="#cbd4dc" stroke="#cbd4dc"/>
+<text x="715" y="972" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#263443">Validación pendiente</text>
+<text x="715" y="1004" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#263443">Comparar las pantallas con la ejecución de la GUI.</text>
+<text x="715" y="1030" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#263443">Registrar observaciones y capturas del equipo.</text>
+<text x="715" y="1056" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#263443">Los esquemas representan la distribución general.</text>
+</svg>
