@@ -21,6 +21,7 @@ from src.infraestructura.modelos import (
     ClienteModel,
     DetallePedidoModel,
     EtiquetaModel,
+    PagoWebModel,
     PedidoModel,
     ProductoModel,
 )
@@ -219,6 +220,8 @@ class PedidoRepositorio:
         documento_cliente: str,
         items: Sequence[tuple[str, int]],
         estado: str = "PENDIENTE",
+        *,
+        pago_web: PagoWebModel | None = None,
     ) -> PedidoModel:
         """Crea un pedido, valida stock, descuenta inventario y calcula totales."""
         if not items:
@@ -270,6 +273,8 @@ class PedidoRepositorio:
                         producto.stock -= cantidad
 
             pedido.total = calcular_total_pedido(lineas)
+            if pago_web is not None:
+                pedido.pago_web = pago_web
             self.session.add(pedido)
             self.session.commit()
             self.session.refresh(pedido)

@@ -911,6 +911,15 @@ class ModalDetallePedido(Modal):
             anchor="w",
         ).pack(fill="x", pady=(0, 8))
 
+        if self.pedido.pago_web:
+            pago = self.pedido.pago_web
+            ctk.CTkLabel(
+                self.cuerpo,
+                text=f"Compra web | {pago.metodo} | {pago.referencia}",
+                text_color=TEXTO_MEDIO,
+                wraplength=550,
+            ).pack(fill="x", pady=(0, 10))
+
         subtotal = 0.0
         for detalle in self.pedido.detalles:
             subtotal += detalle.subtotal

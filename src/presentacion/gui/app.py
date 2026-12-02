@@ -348,6 +348,7 @@ class AplicacionOptiFiber(ctk.CTk):
             return
         if self._pantalla is not None:
             self._pantalla.destroy()
+        self.session.expire_all()  # Recarga los cambios realizados por la tienda web.
         pantalla = self._pantallas[clave](self.contenido, self, **kwargs)
         pantalla.grid(row=0, column=0, sticky="nsew")
         self._pantalla = pantalla

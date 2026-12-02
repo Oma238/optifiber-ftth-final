@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OptiFiber Shop | Fibra óptica y conectividad</title>
+<link rel="stylesheet" href="/static/tienda.css">
+</head>
+<body>
+<header><strong>OPTIFIBER <em>/ SHOP</em></strong><span class="top-note">Especialistas en conectividad · Demo local</span><a href="#carrito-panel" class="cart-link">Mi carrito <span id="cantidad">0</span></a></header>
+<main>
+<section class="hero"><div><small>TECNOLOGÍA PARA TU HOGAR</small><h1>Conecta tu mundo.</h1><p>Encuentra equipos de red, fibra óptica y accesorios para llevar tu conexión al siguiente nivel.</p><a href="#catalogo" class="hero-link">Explorar productos →</a></div><img src="/static/productos/hero.png" alt="Hogar conectado mediante fibra óptica"></section>
+<div class="perks"><span>✓ Inventario actualizado</span><span>✓ Precios en soles</span><span>✓ Compra de demostración</span></div>
+<div class="layout"><section><div class="section-head"><div><small>CATÁLOGO</small><h2>Encuentra tu equipo ideal</h2></div></div><div class="filters"><input id="buscar" placeholder="Buscar producto o SKU" aria-label="Buscar producto"><select id="categoria" aria-label="Categoría"><option>Todas</option></select><button id="actualizar" class="secundario">Actualizar</button></div><div id="catalogo" class="catalogo" aria-live="polite"></div></section>
+<aside id="carrito-panel"><h2>Mi carrito</h2><div id="carrito"></div><div class="resumen"><p>Subtotal <b id="subtotal">S/ 0.00</b></p><p>Descuento <b id="descuento">S/ 0.00</b></p><p class="total">TOTAL <b id="total">S/ 0.00</b></p></div><button id="confirmar" disabled>Continuar compra →</button><small>Compra local · Sin cobros reales.</small><p role="status" id="mensaje"></p></aside></div>
+</main>
+<dialog id="detalle"><h2 id="detalle-titulo"></h2><p id="detalle-texto"></p><button id="cerrar">Cerrar</button></dialog>
+<dialog id="checkout-modal"><div class="checkout-head"><div><small>FINALIZA TU COMPRA</small><h2 id="paso-titulo">Datos del comprador</h2></div><button id="cerrar-checkout" class="secundario" aria-label="Cerrar">×</button></div>
+<div class="pasos"><span id="p1" class="activo">1 · Datos</span><span id="p2">2 · Pago</span><span id="p3">3 · Pedido</span></div>
+<form id="checkout">
+<section id="datos"><label>Nombre completo<input name="nombre" required maxlength="200"></label><label>DNI / RUC<input name="documento" required pattern="[0-9]{8}|[0-9]{11}" inputmode="numeric"></label><label>Teléfono<input name="telefono" required maxlength="40"></label><label>Dirección<input name="direccion" required maxlength="200"></label><button type="button" id="ir-pago">Continuar al pago →</button></section>
+<section id="pago" hidden><p>Elige cómo deseas pagar. Todos los métodos son de demostración.</p><label class="opcion"><input type="radio" name="metodo" value="contraentrega" checked><span><b>Contraentrega</b><small>Pago al recibir el pedido (simulado).</small></span></label><label class="opcion"><input type="radio" name="metodo" value="billetera_demo"><span><b>Billetera digital · Yape / Plin</b><small>Simulación, sin QR ni envío de dinero.</small></span></label><label class="opcion"><input type="radio" name="metodo" value="tarjeta_demo"><span><b>Tarjeta de crédito o débito</b><small>Simulación sin datos de tarjeta.</small></span></label><label class="opcion"><input type="radio" name="metodo" value="transferencia_demo"><span><b>Transferencia bancaria</b><small>Simulación sin cuentas bancarias reales.</small></span></label><div class="total">Total del pedido <b id="total-pago"></b></div><button type="submit" id="enviar">Registrar pedido de demostración</button><button type="button" id="volver" class="secundario">Volver a datos</button></section>
+</form>
+<section id="recibo" hidden><div class="check">✓</div><h2>¡Pedido registrado!</h2><p id="recibo-texto"></p><p id="recibo-ref"></p><p>Estado: pendiente de confirmación por administración. No se ha realizado ningún cobro.</p><button id="terminar">Seguir comprando</button></section><p role="status" id="error-checkout"></p></dialog>
+<script src="/static/tienda.js" defer></script></body></html>
