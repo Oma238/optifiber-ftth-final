@@ -14,9 +14,11 @@ Base verificada: `70a43bc` (PR #20). Las asignaciones y estimaciones son propues
 | [PBI-08 · Integración web y escritorio](PBI-08.md) | Alta | 5 | Amaru Ai-me y Julio Díaz | Implementado; verificar en ambas interfaces |
 | [PBI-09 · QA, Docker e integración continua](PBI-09.md) | Alta | 5 | Julio Díaz | CI aprobado; Issue #9 abierto |
 | [PBI-10 · Gestión y entrega final](PBI-10.md) | Alta | 3 | Omar Huallpayunca | Pendiente de cierre |
-| [PBI-11 · Autenticación de clientes](PBI-11.md) | Alta | 8 | Kevin Llerena | Pendiente |
-| [PBI-12 · Historial y seguimiento de compras](PBI-12.md) | Media | 5 | Julio Díaz y Amaru Ai-me | Pendiente |
-| [PBI-13 · Comprobante descargable PDF](PBI-13.md) | Media | 3 | Julio Díaz | Pendiente |
+| [PBI-11 · Autenticación de clientes](PBI-11.md) | Alta | 8 | Kevin Llerena | Código y pruebas en rama; Issue #30 abierto |
+| [PBI-12 · Historial y seguimiento de compras](PBI-12.md) | Media | 5 | Julio Díaz y Amaru Ai-me | Código y pruebas en rama; Issue #31 abierto |
+| [PBI-13 · Comprobante descargable PDF](PBI-13.md) | Media | 3 | Julio Díaz | Código y pruebas en rama; Issue #32 abierto |
+
+La rama `feature/cuentas-historial-constancia` requiere revisión y PR antes de atribuir estos cambios al `main`. Las capturas, aceptación del PO y cierre de los Issues siguen pendientes.
 
 ## Evidencias verificadas
 
@@ -37,3 +39,8 @@ Base verificada: `70a43bc` (PR #20). Las asignaciones y estimaciones son propues
 ## Gestión
 
 PBI-01 corresponde al Issue #1 (título previo PBI-02, cambiar solo tras revisión); PBI-09 corresponde al Issue #9. Issues #2 y #3 están cerrados y sirven de evidencia de interfaz. No duplicar esos registros ni cerrar automáticamente los nuevos.
+
+Los Issues #22–#29 corresponden, en orden, a PBI-02–PBI-08 y PBI-10; los
+Issues #30–#32 corresponden a PBI-11–PBI-13. Al 2 de diciembre de 2026
+estos Issues siguen abiertos. Los criterios técnicos deben contrastarse con
+evidencia de operación real antes de solicitar el cierre al Product Owner.

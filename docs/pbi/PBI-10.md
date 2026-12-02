@@ -4,7 +4,7 @@
 - Prioridad: Alta
 - Estimación propuesta: 3 puntos
 - Estado técnico: Pendiente de cierre
-- Issue existente: Por registrar
+- Issue existente: [#31](https://github.com/Oma238/optifiber-ftth-final/issues/31) (abierto)
 
 ## Historia de usuario
 
@@ -29,3 +29,10 @@ Como Product Owner, quiero gestionar alcance, evidencias y publicación de la en
 - [ ] Evidencias revisadas por el equipo.
 - [ ] Pruebas y calidad aprobadas cuando corresponda.
 - [ ] PO valida y cierra el Issue.
+
+## Evidencia de gestión del cierre
+
+- Tablero del proyecto: https://github.com/users/drakosa1/projects/1 (administrado por drakosa1; contiene los 13 issues del repositorio)
+- Milestone con fecha de entrega 2026-12-02: https://github.com/Oma238/optifiber-ftth-final/milestone/1
+- Issues de los PBI vinculados al seguimiento: #1, #9 y #22–#32.
+- Pendiente de cierre: revisión de PR, evidencias reales, validación de la entidad, CI final y actualización del informe.

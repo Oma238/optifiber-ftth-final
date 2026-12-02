@@ -42,6 +42,7 @@ def realizar_compra(
     direccion: str,
     total_esperado: float,
     metodo: str = "contraentrega",
+    cliente_autenticado_id: int | None = None,
 ):
     """Registra un pedido pendiente; no procesa pagos reales."""
     if metodo not in {"contraentrega", "billetera_demo", "tarjeta_demo", "transferencia_demo"}:
@@ -57,6 +58,10 @@ def realizar_compra(
         if total != total_esperado:
             raise ErrorDominio("El precio cambio. Revisa el carrito nuevamente.")
         cliente = ClienteRepositorio(session).buscar_por_documento(documento)
+        if cliente_autenticado_id is not None and (
+            cliente is None or cliente.id != cliente_autenticado_id
+        ):
+            raise ErrorDominio("La cuenta no corresponde al cliente del pedido.")
         if cliente is None:
             cliente = ClienteModel(
                 nombre=nombre.strip(),
@@ -67,6 +72,8 @@ def realizar_compra(
             )
             session.add(cliente)
             session.flush()
+        elif cliente.cuenta is not None and cliente_autenticado_id != cliente.id:
+            raise ErrorDominio("Inicia sesion para comprar con esta cuenta.")
         elif cliente.nombre.casefold() != nombre.strip().casefold():
             raise ErrorDominio("El nombre no coincide con el registro del cliente.")
         elif cliente.telefono != telefono.strip() or cliente.direccion != direccion.strip():
