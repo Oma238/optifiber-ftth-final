@@ -22,3 +22,22 @@ Para abrir la ventana local sin contenedor:
 ```bash
 python src/main.py
 ```
+
+### Ejecutar la interfaz dentro de Docker
+
+```bash
+docker compose up -d --build --wait --wait-timeout 90
+```
+
+Abre http://localhost:6080/vnc.html y pulsa Connect. La interfaz de escritorio
+se muestra mediante noVNC y el acceso se publica solamente en localhost.
+
+La base SQLite se almacena en el volumen persistente `optifiber_data`.
+
+```bash
+docker compose down
+docker compose up -d --wait --wait-timeout 90
+```
+
+El volumen se conserva con estos comandos. Consulta la
+[guía de ejecución y persistencia](docs/GUI_DOCKER.md).
