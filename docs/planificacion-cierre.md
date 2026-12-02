@@ -57,3 +57,11 @@ Cada actividad se desarrolla en una rama independiente.
 Los cambios se integran mediante Pull Request hacia develop.
 Después de superar las pruebas y revisiones, se publica
 el incremento en main mediante una integración final.
+## Tablero y Milestone de cierre
+
+- Tablero GitHub Projects: https://github.com/users/drakosa1/projects/1 (tablero externo al propietario del repositorio)
+- Milestone: https://github.com/Oma238/optifiber-ftth-final/milestone/1
+- Fecha acordada de entrega: 2026-12-02
+- Seguimiento: Issues #1, #9 y #22–#32 incorporados al tablero y al Milestone.
+- Estados de seguimiento: pendiente, en desarrollo, en revisión, validación y evidencias, terminado.
+- Responsable de coordinación y cierre: Omar Huallpayunca Carrión.
