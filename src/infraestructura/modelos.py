@@ -166,8 +166,25 @@ class PedidoModel(Base):
         order_by="DetallePedidoModel.id",
     )
 
+    pago_web: Mapped[PagoWebModel | None] = relationship(
+        back_populates="pedido", cascade="all, delete-orphan"
+    )
+
     def __repr__(self) -> str:
         return f"PedidoModel(id={self.id!r}, estado={self.estado!r}, total={self.total!r})"
+
+
+class PagoWebModel(Base):
+    """Datos de checkout de demostracion, sin credenciales de pago."""
+
+    __tablename__ = "pagos_web"
+
+    pedido_id: Mapped[int] = mapped_column(
+        ForeignKey("pedidos.id", ondelete="CASCADE"), primary_key=True
+    )
+    metodo: Mapped[str] = mapped_column(String(30), nullable=False)
+    referencia: Mapped[str] = mapped_column(String(40), unique=True, nullable=False)
+    pedido: Mapped[PedidoModel] = relationship(back_populates="pago_web")
 
 
 class DetallePedidoModel(Base):
