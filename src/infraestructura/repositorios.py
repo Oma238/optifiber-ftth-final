@@ -13,6 +13,7 @@ from src.dominio.servicios import (
     calcular_total_pedido,
     validar_cantidad,
     validar_documento,
+    validar_precio_finito,
     validar_stock,
 )
 from src.infraestructura.modelos import (
@@ -142,6 +143,7 @@ class CatalogoRepositorio:
         nombre = nombre.strip()
         if not sku or not nombre:
             raise ErrorDominio("El SKU y el nombre del producto son obligatorios.")
+        validar_precio_finito(precio)
         if precio < 0:
             raise ErrorDominio("El precio no puede ser negativo.")
         if stock < 0:
