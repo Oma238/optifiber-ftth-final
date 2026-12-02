@@ -262,3 +262,13 @@ def test_categoria_sin_nombre_no_se_guarda(db_session):
         CatalogoRepositorio(db_session).crear_categoria("   ")
 
     assert db_session.scalar(select(func.count(CategoriaModel.id))) == 0
+
+
+@pytest.mark.parametrize("precio", ["nan", "inf", "-inf"])
+def test_modal_producto_rechaza_precio_no_finito(db_session, datos_regresion, precio):
+    modal = _modal_producto(db_session, precio, "5")
+    modal._guardar()
+
+    modal.mostrar_error.assert_called_once_with("El precio debe ser un numero finito.")
+    modal.cerrar.assert_not_called()
+    assert db_session.scalar(select(func.count(ProductoModel.id))) == 2

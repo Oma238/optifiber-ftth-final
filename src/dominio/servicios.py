@@ -9,6 +9,7 @@ from __future__ import annotations
 
 from collections.abc import Iterable
 from decimal import ROUND_HALF_UP, Decimal
+from math import isfinite
 
 CENTIMOS = Decimal("0.01")
 UMBRAL_DESCUENTO = Decimal("1500.00")
@@ -24,6 +25,12 @@ def _a_decimal(valor: float | int | Decimal) -> Decimal:
     return Decimal(str(valor))
 
 
+def validar_precio_finito(precio: float) -> None:
+    """Rechaza precios NaN e infinitos."""
+    if not isfinite(precio):
+        raise ErrorDominio("El precio debe ser un numero finito.")
+
+
 def _redondear(valor: Decimal) -> Decimal:
     return valor.quantize(CENTIMOS, rounding=ROUND_HALF_UP)
 
@@ -32,6 +39,7 @@ def calcular_subtotal(cantidad: int, precio_unitario: float) -> float:
     """Calcula el subtotal de una linea y lo redondea a dos decimales."""
     if cantidad <= 0:
         raise ErrorDominio("La cantidad debe ser mayor que cero.")
+    validar_precio_finito(precio_unitario)
     if precio_unitario < 0:
         raise ErrorDominio("El precio unitario no puede ser negativo.")
 

@@ -50,3 +50,9 @@ def test_validar_documento_acepta_dni_y_ruc():
 def test_validar_documento_rechaza_formatos_invalidos(documento):
     with pytest.raises(ErrorDominio):
         validar_documento(documento)
+
+
+@pytest.mark.parametrize("precio", [float("nan"), float("inf"), float("-inf")])
+def test_subtotal_rechaza_precio_no_finito(precio):
+    with pytest.raises(ErrorDominio, match="numero finito"):
+        calcular_subtotal(1, precio)
