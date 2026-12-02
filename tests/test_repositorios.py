@@ -139,3 +139,20 @@ def test_reactivar_sin_stock_conserva_cancelacion(db_session, datos_base):
     db_session.expire_all()
     assert repo.obtener(pedido.id).estado == "CANCELADO"
     assert datos_base["producto"].stock == 0
+
+
+@pytest.mark.parametrize("precio", [float("nan"), float("inf"), float("-inf")])
+def test_catalogo_rechaza_precio_no_finito(db_session, datos_base, precio):
+    repo = CatalogoRepositorio(db_session)
+
+    with pytest.raises(ErrorDominio, match="numero finito"):
+        repo.crear_producto(
+            "INVALIDO-01",
+            "Producto de prueba",
+            precio,
+            5,
+            datos_base["categoria"].id,
+        )
+
+    assert repo.buscar_por_sku("INVALIDO-01") is None
+    assert len(repo.listar_productos()) == 1
