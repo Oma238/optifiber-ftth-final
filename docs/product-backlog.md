@@ -79,3 +79,8 @@ pedidos y reportes desde una interfaz gráfica.
 - Documentación de wireframes.
 - Contenerización con persistencia.
 - Informe final por competencias.
+
+## Actualización B2C
+
+La planificación ampliada, con 13 PBI, historias, criterios, responsables
+propuestos, diagramas y evidencias, se encuentra en [docs/pbi](pbi/README.md).
