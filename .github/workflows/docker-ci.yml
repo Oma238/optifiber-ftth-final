@@ -2,9 +2,9 @@ name: Docker CI
 
 on:
   pull_request:
-    branches: [main]
+    branches: [main, develop]
   push:
-    branches: [main]
+    branches: [main, develop]
 
 jobs:
   pruebas-en-docker:
@@ -13,5 +13,48 @@ jobs:
       - uses: actions/checkout@v4
       - name: Construir la imagen
         run: docker compose --profile pruebas build
-      - name: Ejecutar las pruebas en el contenedor
+      - name: Ejecutar pruebas en el contenedor
         run: docker compose --profile pruebas run --rm pruebas
+      - name: Iniciar la aplicacion
+        run: docker compose up -d --wait --wait-timeout 90
+      - name: Comprobar acceso a la interfaz
+        run: curl --fail http://127.0.0.1:6080/vnc.html
+      - name: Registrar cliente de prueba mediante ORM
+        run: |
+          docker compose exec -T aplicacion python - <<'PY'
+          from src.infraestructura.db import crear_engine, crear_session_factory
+          from src.infraestructura.repositorios import ClienteRepositorio
+
+          engine = crear_engine()
+          try:
+              with crear_session_factory(engine)() as session:
+                  cliente = ClienteRepositorio(session).crear("Cliente CI Docker", "98765432")
+                  print(f"Cliente registrado: {cliente.documento} - {cliente.nombre}")
+          finally:
+              engine.dispose()
+          PY
+      - name: Recrear contenedor conservando el volumen
+        run: |
+          docker compose down
+          docker compose up -d --wait --wait-timeout 90
+      - name: Verificar persistencia mediante ORM
+        run: |
+          docker compose exec -T aplicacion python - <<'PY'
+          from src.infraestructura.db import crear_engine, crear_session_factory
+          from src.infraestructura.repositorios import ClienteRepositorio
+
+          engine = crear_engine()
+          try:
+              with crear_session_factory(engine)() as session:
+                  cliente = ClienteRepositorio(session).buscar_por_documento("98765432")
+                  assert cliente is not None
+                  assert cliente.nombre == "Cliente CI Docker"
+                  print(f"Persistencia verificada: {cliente.documento} - {cliente.nombre}")
+          finally:
+              engine.dispose()
+          PY
+        if: failure()
+        run: docker compose logs
+      - name: Detener los contenedores del CI
+        if: always()
+        run: docker compose down
